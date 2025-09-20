@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <section>
+
+ <h1>slider in css</h1>
+    <img class="myslides" src="tree.jpg" alt="tree" style="height:380px ;">
+        <img class="myslides" src="flower jpg" alt="tree" style="height:380px ;">
+  <img class="myslides" src="grass.jpg" alt="tree" style="height:380px ;">
+   </section>
+   
+<script>
+
+var myIndex = 0;
+
+carousel()
+
+function carousel(){
+
+var i;
+
+var x = document.getElementsByClassName("myslides");
+
+for(i=0;i<x.length;i++){
+
+x[i].style.display = "none";
+
+}
+
+myIndex++;
+
+if(myIndex > x.length){
+
+myIndex = 1
+
+}
+
+x[myIndex-1].style.display = "block";
+
+setTimeout(carousel,3000);
+
+}
+
+</script>
+</body>
+</html>
